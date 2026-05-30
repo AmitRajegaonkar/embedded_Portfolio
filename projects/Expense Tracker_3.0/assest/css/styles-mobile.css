@@ -1,0 +1,129 @@
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    background-color: #4d4d4d;
+    color: white;
+    overflow-x: hidden;
+}
+
+p { 
+    margin: 7px 5%;
+}
+
+h1, h4 {
+    margin: 0 5%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.type2, .type3, .typ4, .typ5, .typ6, .typ7 , .type9{
+    position: relative;
+    display: flex;
+    color: red;
+}
+.typ7{
+    margin-left: 270px;
+}
+.typ6{
+    left: 23px;
+}
+.typ4{
+ left:340px
+}
+.typ5{
+ left:32px
+}
+.type2, .type3, type9 {
+    bottom: 190px;
+}
+
+.typ4, .typ5, .typ6, .typ7 {
+    bottom: 142px;
+    color: white;
+}
+
+.typ5, .typ6 {
+    bottom: 118px;
+}
+
+.typ6, .typ7, .typ4 {
+    text-decoration: none;
+}
+.type3{
+    bottom: 135px;
+    left: 5px;
+}
+.type3:hover {
+    cursor: pointer;
+}
+
+.type9{
+    bottom: 135px;
+    left: 28px;
+}
+.type9:hover {
+    cursor: pointer;
+}
+
+
+.type {
+    margin: 0 5%;
+    height: 30px;
+    width: calc(90% - 16px);
+    border-radius: 5px;
+    border-style: ridge;
+    border-color: rgb(186, 186, 186);
+    background-color: #272727;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: smaller;
+    color: white;
+}
+
+.but {
+    height: 50px;
+    width: calc(90% - 16px);
+    margin: 30px 5%;
+    border-radius: 5px;
+    border: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: medium;
+    background-color: #1B1A55;
+    color: white;
+}
+
+.but:hover {
+    cursor: pointer;
+    background-color: #272582;
+}
+
+.main {
+    padding: 25px;
+    border-radius: 40px;
+    margin: 0% 0%;
+    height: auto;
+    width: 90%;
+    background-color: #272727;
+    box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.517);
+}
+
+.div0 {
+    margin-top: 15%;
+    margin-right: 5%;
+    margin-left: 5%;
+    margin-bottom: 23%;
+}
+
+.div2 {
+    padding: 20px;
+    background-color: #1B1A55;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+.div1{
+    margin-top: 15px;
+}
